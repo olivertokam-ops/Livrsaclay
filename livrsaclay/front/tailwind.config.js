@@ -1,0 +1,13 @@
+/** @type {import('tailwindcss').Config} */
+export default {
+  content: ["./index.html", "./src/**/*.{ts,tsx}"],
+  theme: {
+    extend: {
+      // Couleurs provisoires : à remplacer par la charte de Jean Philippe (milieu S1)
+      colors: {
+        brand: { DEFAULT: "#0f766e", dark: "#115e59", light: "#ccfbf1" },
+      },
+    },
+  },
+  plugins: [],
+};
